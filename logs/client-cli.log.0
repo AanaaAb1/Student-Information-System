@@ -1,0 +1,7 @@
+[2026-01-19 23:05:16.519] [INFO] [SIS] Logger initialized with custom file: client-cli.log
+[2026-01-19 23:05:16.629] [INFO] [SIS] Connected to RMI server
+[2026-01-19 23:08:55.423] [INFO] [SIS] Logger initialized with custom file: client-cli.log
+[2026-01-19 23:08:55.605] [INFO] [SIS] Connected to RMI server
+[2026-01-19 23:09:08.166] [INFO] [SIS] User logged in: admin (ADMIN)
+[2026-01-19 23:10:01.389] [INFO] [SIS] Student added: 7 - Aanaa Abdella
+[2026-01-20 00:01:22.103] [SEVERE] [SIS] Client error: No line found

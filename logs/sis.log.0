@@ -1,0 +1,92 @@
+[2026-01-19 22:41:50.957] [INFO] [SIS] Logger initialized successfully
+[2026-01-19 22:41:50.958] [INFO] [SIS] Loading configuration...
+[2026-01-19 22:41:50.959] [INFO] [SIS] Configuration loaded successfully
+[2026-01-19 22:41:50.961] [INFO] [SIS] ===========================================
+[2026-01-19 22:41:50.961] [INFO] [SIS] Student Information System - Server Starting
+[2026-01-19 22:41:50.961] [INFO] [SIS] ===========================================
+[2026-01-19 22:41:50.962] [INFO] [SIS] Initializing database connection...
+[2026-01-19 22:41:50.965] [SEVERE] [SIS] MySQL JDBC Driver not found: com.mysql.cj.jdbc.Driver
+[2026-01-19 22:41:50.967] [SEVERE] [SIS] Failed to start server: MySQL JDBC Driver not found
+[2026-01-19 22:53:17.661] [INFO] [SIS] Logger initialized successfully
+[2026-01-19 22:53:17.662] [INFO] [SIS] Loading configuration...
+[2026-01-19 22:53:17.663] [INFO] [SIS] Configuration loaded successfully
+[2026-01-19 22:53:17.666] [INFO] [SIS] ===========================================
+[2026-01-19 22:53:17.666] [INFO] [SIS] Student Information System - Server Starting
+[2026-01-19 22:53:17.666] [INFO] [SIS] ===========================================
+[2026-01-19 22:53:17.667] [INFO] [SIS] Initializing database connection...
+[2026-01-19 22:53:17.796] [SEVERE] [SIS] Failed to start server: The server requested SCRAM-based authentication, but the password is an empty string.
+[2026-01-19 22:53:32.161] [INFO] [SIS] Logger initialized successfully
+[2026-01-19 22:53:32.162] [INFO] [SIS] Loading configuration...
+[2026-01-19 22:53:32.163] [INFO] [SIS] Configuration loaded successfully
+[2026-01-19 22:53:32.165] [INFO] [SIS] ===========================================
+[2026-01-19 22:53:32.165] [INFO] [SIS] Student Information System - Server Starting
+[2026-01-19 22:53:32.165] [INFO] [SIS] ===========================================
+[2026-01-19 22:53:32.166] [INFO] [SIS] Initializing database connection...
+[2026-01-19 22:53:32.291] [SEVERE] [SIS] Failed to start server: The server requested SCRAM-based authentication, but the password is an empty string.
+[2026-01-19 22:55:26.874] [INFO] [SIS] Logger initialized successfully
+[2026-01-19 22:55:26.875] [INFO] [SIS] Loading configuration...
+[2026-01-19 22:55:26.876] [INFO] [SIS] Configuration loaded successfully
+[2026-01-19 22:55:26.878] [INFO] [SIS] ===========================================
+[2026-01-19 22:55:26.879] [INFO] [SIS] Student Information System - Server Starting
+[2026-01-19 22:55:26.879] [INFO] [SIS] ===========================================
+[2026-01-19 22:55:26.879] [INFO] [SIS] Initializing database connection...
+[2026-01-19 22:55:27.362] [INFO] [SIS] Database initialized successfully
+[2026-01-19 22:55:27.377] [INFO] [SIS] Database connection established successfully
+[2026-01-19 22:55:27.377] [INFO] [SIS] Initializing database schema...
+[2026-01-19 22:55:27.419] [INFO] [SIS] Students table created/verified
+[2026-01-19 22:55:27.434] [INFO] [SIS] Users table created/verified
+[2026-01-19 22:55:27.448] [INFO] [SIS] Database indexes created/verified
+[2026-01-19 22:55:27.448] [INFO] [SIS] Database schema initialized
+[2026-01-19 22:55:27.449] [INFO] [SIS] Starting RMI registry on port 1099...
+[2026-01-19 22:55:27.467] [INFO] [SIS] RMI registry created on port 1099
+[2026-01-19 22:55:27.467] [INFO] [SIS] Creating StudentService implementation...
+[2026-01-19 22:55:27.500] [INFO] [SIS] StudentServiceImpl initialized
+[2026-01-19 22:55:27.500] [INFO] [SIS] Exporting remote object...
+[2026-01-19 22:55:27.501] [SEVERE] [SIS] Failed to start server: object already exported
+[2026-01-19 22:56:18.620] [INFO] [SIS] Logger initialized successfully
+[2026-01-19 22:56:18.622] [INFO] [SIS] Loading configuration...
+[2026-01-19 22:56:18.623] [INFO] [SIS] Configuration loaded successfully
+[2026-01-19 22:56:18.626] [INFO] [SIS] ===========================================
+[2026-01-19 22:56:18.627] [INFO] [SIS] Student Information System - Server Starting
+[2026-01-19 22:56:18.627] [INFO] [SIS] ===========================================
+[2026-01-19 22:56:18.629] [INFO] [SIS] Initializing database connection...
+[2026-01-19 22:56:19.413] [INFO] [SIS] Database initialized successfully
+[2026-01-19 22:56:19.430] [INFO] [SIS] Database connection established successfully
+[2026-01-19 22:56:19.431] [INFO] [SIS] Initializing database schema...
+[2026-01-19 22:56:19.442] [INFO] [SIS] Students table created/verified
+[2026-01-19 22:56:19.444] [INFO] [SIS] Users table created/verified
+[2026-01-19 22:56:19.448] [INFO] [SIS] Database indexes created/verified
+[2026-01-19 22:56:19.449] [INFO] [SIS] Database schema initialized
+[2026-01-19 22:56:19.450] [INFO] [SIS] Starting RMI registry on port 1099...
+[2026-01-19 22:56:19.475] [INFO] [SIS] RMI registry created on port 1099
+[2026-01-19 22:56:19.476] [INFO] [SIS] Creating StudentService implementation...
+[2026-01-19 22:56:19.523] [INFO] [SIS] StudentServiceImpl initialized
+[2026-01-19 22:56:19.523] [INFO] [SIS] Remote object ready
+[2026-01-19 22:56:19.524] [INFO] [SIS] Binding service as 'StudentService'...
+[2026-01-19 22:56:19.524] [INFO] [SIS] Service bound successfully
+[2026-01-19 22:56:19.524] [INFO] [SIS] ===========================================
+[2026-01-19 22:56:19.525] [INFO] [SIS] Server Information:
+[2026-01-19 22:56:19.525] [INFO] [SIS]   Hostname: fedora
+[2026-01-19 22:56:19.525] [INFO] [SIS]   IP Address: 10.232.92.81
+[2026-01-19 22:56:19.526] [INFO] [SIS]   RMI Port: 1099
+[2026-01-19 22:56:19.526] [INFO] [SIS]   Service Name: StudentService
+[2026-01-19 22:56:19.527] [INFO] [SIS]   Service URL: rmi://10.232.92.81:1099/StudentService
+[2026-01-19 22:56:19.527] [INFO] [SIS] ===========================================
+[2026-01-19 22:56:19.529] [INFO] [SIS] Server is ready and waiting for client connections...
+[2026-01-19 22:56:19.530] [INFO] [SIS] Press Ctrl+C to shutdown the server
+[2026-01-19 22:59:17.294] [INFO] [SIS] Student added: 1 - Abdusabur
+[2026-01-19 22:59:17.295] [INFO] [SIS] Student added successfully: 1
+[2026-01-19 23:09:08.164] [INFO] [SIS] User authenticated: admin
+[2026-01-19 23:09:08.165] [INFO] [SIS] User logged in: admin with role: ADMIN
+[2026-01-19 23:10:01.386] [INFO] [SIS] Student added: 7 - Aanaa Abdella
+[2026-01-19 23:10:01.387] [INFO] [SIS] Student added successfully: 7
+[2026-01-19 23:11:39.227] [INFO] [SIS] User authenticated: student
+[2026-01-19 23:11:39.228] [INFO] [SIS] User logged in: student with role: STUDENT
+[2026-01-19 23:40:44.471] [INFO] [SIS] User authenticated: admin
+[2026-01-19 23:40:44.472] [INFO] [SIS] User logged in: admin with role: ADMIN
+[2026-01-19 23:42:00.676] [INFO] [SIS] Student added: 8 - Ana
+[2026-01-19 23:42:00.677] [INFO] [SIS] Student added successfully: 8
+[2026-01-19 23:44:07.803] [INFO] [SIS] User authenticated: student
+[2026-01-19 23:44:07.804] [INFO] [SIS] User logged in: student with role: STUDENT
+[2026-01-19 23:51:07.787] [INFO] [SIS] User authenticated: student
+[2026-01-19 23:51:07.787] [INFO] [SIS] User logged in: student with role: STUDENT
